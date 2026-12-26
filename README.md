@@ -1,6 +1,6 @@
 # CIB Customer Insights Case Study
 
-The deliverables for the CIB Customer Insights case study on the Olist dataset: a Power BI dashboard, the processed data tables behind it, and a methodology report that records every step of the pipeline. The repository name does not describe the contents. Everything inside belongs to this case study.
+This is the graduation project from the Instant Software Solutions data analysis program: a CIB customer insights case study built on the Olist e-commerce dataset. The repository keeps the name it was created with. Everything inside belongs to this project: a Power BI dashboard, the processed data tables behind it, and a methodology report that records every step of the pipeline.
 
 ## Files
 
